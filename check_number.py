@@ -1,8 +1,11 @@
-def check_number():
-    num = int(input("input number : "))
-    if num % 2 == 0:
-        print("even")
-    else:
-        print("odd")
+num = int(input("input a number : "))
+def check_number(num):
 
-check_number()
+
+    if num % 2 == 0:
+        return "even"
+    else:
+        return "odd"
+
+result = check_number(num)
+print(result)

@@ -1,12 +1,14 @@
-def count_vowels():
+input_str = input("input your str : ")
+def count_vowels(input_str):
+
     count = 0
-    input_str = input("input your str : ")
     for i in input_str:
-        if i in "a""e""i""o""u""A""E""I""O""U":
+        if i.lower() in "a""e""i""o""u":
             count += 1
-    print(count)
+    return count
 
 
-count_vowels()
+result = count_vowels(input_str)
+print(result)
 
 

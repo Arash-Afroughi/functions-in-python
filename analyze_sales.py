@@ -1,5 +1,6 @@
-def analyze_sales():
-    input_sales = (input("input sales (space for next) :  "))
+input_sales = (input("input sales (space for next) :  "))
+def analyze_sales(input_sales):
+
     sales = []
 
     for i in input_sales.split():
@@ -9,9 +10,10 @@ def analyze_sales():
              "most" : max(sales),
             "least" : min(sales)
     }
-    print(analyze)
+    return (analyze)
 
-analyze_sales()
+result = analyze_sales(input_sales)
+print(result)
 
 
 
